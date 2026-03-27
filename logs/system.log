@@ -1,0 +1,292 @@
+top - 18:54:19 up  1:59,  2 users,  load average: 0.47, 0.42, 0.40
+Tasks: 333 total,   1 running, 332 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.1 us,  2.2 sy,  0.0 ni, 91.4 id,  5.4 wa,  0.0 hi,  0.0 si,  0.0 st 
+               total        used        free      shared  buff/cache   available
+Mem:           7.1Gi       3.5Gi       1.4Gi       104Mi       2.5Gi       3.6Gi
+Swap:          7.1Gi       960Mi       6.2Gi
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p6  113G   71G   39G  65% /
+devtmpfs        3.6G     0  3.6G   0% /dev
+tmpfs           3.6G   79M  3.5G   3% /dev/shm
+efivarfs        192K  134K   53K  72% /sys/firmware/efi/efivars
+tmpfs           1.5G  3.3M  1.5G   1% /run
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           3.6G   31M  3.6G   1% /tmp
+/dev/nvme0n1p6  113G   71G   39G  65% /home
+/dev/nvme0n1p5  2.0G  565M  1.3G  31% /boot
+/dev/nvme0n1p1  256M   99M  158M  39% /boot/efi
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs           728M  124K  728M   1% /run/user/1000
+==== SYSTEM REPORT ====
+DATE: Thursday 26 March 2026 07:06:41 PM IST
+CPU:
+%Cpu(s):  2.1 us,  2.1 sy,  0.0 ni, 95.7 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MEMORY:
+               total        used        free      shared  buff/cache   available
+Mem:           7.1Gi       3.6Gi       1.5Gi       115Mi       2.4Gi       3.5Gi
+Swap:          7.1Gi       956Mi       6.2Gi
+DISK:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p6  113G   71G   39G  65% /
+----------------------
+
+==== SYSTEM REPORT ====
+DATE: Thursday 26 March 2026 08:02:14 PM IST
+CPU:
+%Cpu(s):  1.1 us,  2.1 sy,  0.0 ni, 95.8 id,  0.0 wa,  1.1 hi,  0.0 si,  0.0 st 
+MEMORY:
+               total        used        free      shared  buff/cache   available
+Mem:           7.1Gi       3.6Gi       1.5Gi       107Mi       2.3Gi       3.5Gi
+Swap:          7.1Gi       947Mi       6.2Gi
+DISK:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p6  113G   71G   39G  65% /
+----------------------
+
+==== SYSTEM REPORT ====
+DATE: Thursday 26 March 2026 08:02:30 PM IST
+CPU:
+%Cpu(s):  1.1 us,  1.1 sy,  0.0 ni, 97.8 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MEMORY:
+               total        used        free      shared  buff/cache   available
+Mem:           7.1Gi       3.7Gi       1.5Gi       107Mi       2.3Gi       3.5Gi
+Swap:          7.1Gi       946Mi       6.2Gi
+DISK:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p6  113G   71G   39G  65% /
+----------------------
+
+==== SYSTEM REPORT ====
+DATE: Thursday 26 March 2026 08:03:18 PM IST
+CPU:
+%Cpu(s):  1.1 us,  2.2 sy,  0.0 ni, 96.7 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MEMORY:
+               total        used        free      shared  buff/cache   available
+Mem:           7.1Gi       3.6Gi       1.5Gi       107Mi       2.3Gi       3.5Gi
+Swap:          7.1Gi       946Mi       6.2Gi
+DISK:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p6  113G   71G   39G  65% /
+----------------------
+
+==== SYSTEM REPORT ====
+DATE: Thursday 26 March 2026 08:11:33 PM IST
+CPU:
+%Cpu(s):  1.1 us,  1.1 sy,  0.0 ni, 97.8 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MEMORY:
+               total        used        free      shared  buff/cache   available
+Mem:           7.1Gi       3.7Gi       1.6Gi       114Mi       2.2Gi       3.4Gi
+Swap:          7.1Gi       929Mi       6.2Gi
+DISK:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p6  113G   71G   39G  65% /
+----------------------
+
+==== SYSTEM REPORT ====
+DATE: Thursday 26 March 2026 08:13:37 PM IST
+CPU:
+%Cpu(s):  1.1 us,  1.1 sy,  0.0 ni, 97.8 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MEMORY:
+               total        used        free      shared  buff/cache   available
+Mem:           7.1Gi       3.7Gi       1.6Gi       112Mi       2.2Gi       3.4Gi
+Swap:          7.1Gi       929Mi       6.2Gi
+DISK:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p6  113G   71G   39G  65% /
+----------------------
+
+==== SYSTEM REPORT ====
+DATE: Thursday 26 March 2026 08:14:46 PM IST
+CPU:
+%Cpu(s):  1.1 us,  1.1 sy,  0.0 ni, 97.8 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MEMORY:
+               total        used        free      shared  buff/cache   available
+Mem:           7.1Gi       3.7Gi       1.5Gi       113Mi       2.2Gi       3.4Gi
+Swap:          7.1Gi       929Mi       6.2Gi
+DISK:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p6  113G   71G   39G  65% /
+----------------------
+
+==== SYSTEM REPORT ====
+DATE: Thursday 26 March 2026 08:15:17 PM IST
+CPU:
+%Cpu(s):  1.1 us,  1.1 sy,  0.0 ni, 97.8 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MEMORY:
+               total        used        free      shared  buff/cache   available
+Mem:           7.1Gi       3.7Gi       1.6Gi       113Mi       2.2Gi       3.4Gi
+Swap:          7.1Gi       929Mi       6.2Gi
+DISK:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p6  113G   71G   39G  65% /
+----------------------
+
+==== SYSTEM REPORT ====
+DATE: Friday 27 March 2026 11:19:02 AM IST
+CPU:
+%Cpu(s):  0.0 us,  3.0 sy,  0.0 ni, 97.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MEMORY:
+               total        used        free      shared  buff/cache   available
+Mem:           7.1Gi       3.6Gi       795Mi       166Mi       3.1Gi       3.5Gi
+Swap:          7.1Gi       232Mi       6.9Gi
+DISK:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p6  113G   71G   39G  65% /
+----------------------
+
+==== SYSTEM REPORT ====
+DATE: Friday 27 March 2026 11:22:36 AM IST
+CPU:
+%Cpu(s):  1.0 us,  1.0 sy,  0.0 ni, 98.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MEMORY:
+               total        used        free      shared  buff/cache   available
+Mem:           7.1Gi       3.7Gi       1.1Gi       161Mi       2.7Gi       3.4Gi
+Swap:          7.1Gi       330Mi       6.8Gi
+DISK:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p6  113G   71G   39G  65% /
+----------------------
+
+==== SYSTEM REPORT ====
+DATE: Friday 27 March 2026 11:49:32 AM IST
+CPU:
+%Cpu(s): 12.8 us,  1.1 sy,  0.0 ni, 86.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MEMORY:
+               total        used        free      shared  buff/cache   available
+Mem:           7.1Gi       3.9Gi       602Mi       186Mi       3.1Gi       3.2Gi
+Swap:          7.1Gi       317Mi       6.8Gi
+DISK:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p6  113G   71G   39G  65% /
+----------------------
+
+==== SYSTEM REPORT ====
+DATE: Friday 27 March 2026 11:49:58 AM IST
+CPU:
+%Cpu(s):  0.0 us,  3.0 sy,  0.0 ni, 97.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MEMORY:
+               total        used        free      shared  buff/cache   available
+Mem:           7.1Gi       3.8Gi       1.1Gi       190Mi       2.6Gi       3.3Gi
+Swap:          7.1Gi       343Mi       6.8Gi
+DISK:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p6  113G   71G   39G  65% /
+----------------------
+
+==== SYSTEM REPORT ====
+DATE: Friday 27 March 2026 11:53:40 AM IST
+CPU:
+%Cpu(s):  1.0 us,  3.0 sy,  0.0 ni, 95.0 id,  0.0 wa,  1.0 hi,  0.0 si,  0.0 st 
+MEMORY:
+               total        used        free      shared  buff/cache   available
+Mem:           7.1Gi       3.8Gi       1.2Gi       197Mi       2.6Gi       3.3Gi
+Swap:          7.1Gi       340Mi       6.8Gi
+DISK:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p6  113G   71G   39G  65% /
+----------------------
+
+==== SYSTEM REPORT ====
+DATE: Friday 27 March 2026 11:54:15 AM IST
+CPU:
+%Cpu(s):  1.1 us,  2.1 sy,  0.0 ni, 95.8 id,  0.0 wa,  0.0 hi,  1.1 si,  0.0 st 
+MEMORY:
+               total        used        free      shared  buff/cache   available
+Mem:           7.1Gi       3.8Gi       1.2Gi       193Mi       2.6Gi       3.3Gi
+Swap:          7.1Gi       340Mi       6.8Gi
+DISK:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p6  113G   71G   39G  65% /
+----------------------
+
+==== SYSTEM REPORT ====
+DATE: Friday 27 March 2026 11:54:42 AM IST
+CPU:
+%Cpu(s):  2.1 us,  4.2 sy,  0.0 ni, 91.7 id,  0.0 wa,  1.0 hi,  1.0 si,  0.0 st 
+MEMORY:
+               total        used        free      shared  buff/cache   available
+Mem:           7.1Gi       3.8Gi       1.2Gi       195Mi       2.6Gi       3.3Gi
+Swap:          7.1Gi       340Mi       6.8Gi
+DISK:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p6  113G   71G   39G  65% /
+----------------------
+
+==== SYSTEM REPORT ====
+DATE: Friday 27 March 2026 12:22:00 PM IST
+CPU:
+%Cpu(s):  0.0 us,  2.0 sy,  0.0 ni, 97.0 id,  0.0 wa,  1.0 hi,  0.0 si,  0.0 st 
+MEMORY:
+               total        used        free      shared  buff/cache   available
+Mem:           7.1Gi       4.5Gi       182Mi       216Mi       2.9Gi       2.6Gi
+Swap:          7.1Gi       355Mi       6.8Gi
+DISK:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p6  113G   71G   39G  65% /
+----------------------
+
+==== SYSTEM REPORT ====
+DATE: Friday 27 March 2026 12:23:00 PM IST
+CPU:
+%Cpu(s): 15.6 us,  5.2 sy,  0.0 ni, 77.1 id,  0.0 wa,  1.0 hi,  1.0 si,  0.0 st 
+MEMORY:
+               total        used        free      shared  buff/cache   available
+Mem:           7.1Gi       4.4Gi       275Mi       229Mi       2.9Gi       2.7Gi
+Swap:          7.1Gi       379Mi       6.7Gi
+DISK:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p6  113G   71G   39G  65% /
+----------------------
+
+==== SYSTEM REPORT ====
+DATE: Friday 27 March 2026 12:25:00 PM IST
+CPU:
+%Cpu(s):  4.2 us,  5.2 sy,  0.0 ni, 89.6 id,  0.0 wa,  1.0 hi,  0.0 si,  0.0 st 
+MEMORY:
+               total        used        free      shared  buff/cache   available
+Mem:           7.1Gi       4.4Gi       310Mi       213Mi       2.9Gi       2.7Gi
+Swap:          7.1Gi       379Mi       6.7Gi
+DISK:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p6  113G   71G   39G  65% /
+----------------------
+
+==== SYSTEM REPORT ====
+DATE: Friday 27 March 2026 12:30:00 PM IST
+CPU:
+%Cpu(s):  5.1 us,  4.0 sy,  0.0 ni, 88.9 id,  0.0 wa,  1.0 hi,  1.0 si,  0.0 st 
+MEMORY:
+               total        used        free      shared  buff/cache   available
+Mem:           7.1Gi       4.4Gi       251Mi       216Mi       2.9Gi       2.7Gi
+Swap:          7.1Gi       379Mi       6.7Gi
+DISK:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p6  113G   71G   39G  65% /
+----------------------
+
+==== SYSTEM REPORT ====
+DATE: Friday 27 March 2026 12:35:00 PM IST
+CPU:
+%Cpu(s):  1.1 us,  2.1 sy,  0.0 ni, 96.8 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MEMORY:
+               total        used        free      shared  buff/cache   available
+Mem:           7.1Gi       4.6Gi       163Mi       218Mi       2.9Gi       2.6Gi
+Swap:          7.1Gi       408Mi       6.7Gi
+DISK:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p6  113G   71G   39G  65% /
+----------------------
+
+==== SYSTEM REPORT ====
+DATE: Friday 27 March 2026 12:40:00 PM IST
+CPU:
+%Cpu(s):  1.0 us,  3.0 sy,  0.0 ni, 94.0 id,  1.0 wa,  0.0 hi,  1.0 si,  0.0 st 
+MEMORY:
+               total        used        free      shared  buff/cache   available
+Mem:           7.1Gi       4.5Gi       325Mi       200Mi       2.7Gi       2.6Gi
+Swap:          7.1Gi       554Mi       6.6Gi
+DISK:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p6  113G   71G   39G  65% /
+----------------------
+
